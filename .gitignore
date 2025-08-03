@@ -1,2 +1,5 @@
 /report
 /*.jtl
+/.qodo
+/statistics.json
+/productids.json

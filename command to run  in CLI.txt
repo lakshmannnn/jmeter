@@ -2,7 +2,6 @@ Jmeter command to run via CLI
 
 
 $ jmeter -n -t C:/Users/Lakshman/Desktop/perf/CCS-search-filters.jmx -l C:/Users/Lakshman/Desktop/perf/results.jtl -e -o C:/Users/Lakshman/Desktop/perf/report
-bash: jmeter: command not found
 
 
 C:/Users/Lakshman/Desktop/jmeter/apache-jmeter-5.6.3/apache-jmeter-5.6.3/bin/jmeter -n -t C:/Users/Lakshman/Desktop/perf/CCS-search-filters.jmx -l C:/Users/Lakshman/Desktop/perf/results.jtl -e -o C:/Users/Lakshman/Desktop/perf/report
