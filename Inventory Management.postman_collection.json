@@ -1,0 +1,377 @@
+{
+	"info": {
+		"_postman_id": "02427047-506f-41ac-a2cc-5ebf093113a1",
+		"name": "Inventory Management",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "35059418"
+	},
+	"item": [
+		{
+			"name": "productManagement",
+			"item": [
+				{
+					"name": "Create Product",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzQ5OTk0MywiZXhwIjoxNzQ3NTAzNTQzfQ._uCZWf9x8yAEZxS7yQSpDnGtMp-nW6m4YeIfhH8a2I4",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Dell-i7-1\",\r\n  \"price\": 19.99,\r\n  \"productType\": \"laptops\",\r\n  \"quantity\": 0\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/products",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Product",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc1MzQ4OTA1NiwiZXhwIjoxNzUzNDkyNjU2fQ.2vCoYWvc-HmXy-872xVbaXJBe3EUWIxLK2mm-mD0bPI",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Dell-i7-1\",\r\n  \"price\": 19.99,\r\n  \"productType\": \"laptops\",\r\n  \"quantity\": 0\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/products/cb5912ec-d2a2-422c-976e-232abd47f08f",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"products",
+								"cb5912ec-d2a2-422c-976e-232abd47f08f"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Products",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzQ5NDAxMSwiZXhwIjoxNzQ3NDk3NjExfQ.1I0oLiGDxOGkza8XGgmCwYo-fjn8i6oKc4qPzXf4qUw",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/products",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Products by Id",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzQ5NDAxMSwiZXhwIjoxNzQ3NDk3NjExfQ.1I0oLiGDxOGkza8XGgmCwYo-fjn8i6oKc4qPzXf4qUw",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/products",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Prod by Id",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzYwNDg3NywiZXhwIjoxNzQ3NjA4NDc3fQ.3DLltpvY6-mC9vSo_O5FYx0EDtBsDFx9Xg6jOstrqdo",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem-qnkc.onrender.com/products/4cb3d3e7-15b9-4c2f-a253-2440754440c7",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem-qnkc",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"products",
+								"4cb3d3e7-15b9-4c2f-a253-2440754440c7"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "stockManagement",
+			"item": [
+				{
+					"name": "createNewOrder-buy",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzUwNTk2MywiZXhwIjoxNzQ3NTA5NTYzfQ.vmhnJhF72jnvQ7DMQvPlqcrHUelrYjpkxAfNs77SG-A",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"orderType\": \"buy\",\r\n  \"productId\": \"8b8dc3f6-13ab-488f-a429-404a5dfd833b\",\r\n  \"quantity\": 9999\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/orders",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "createNewOrder-sell",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzYyNzg2OCwiZXhwIjoxNzQ3NjMxNDY4fQ.akgVup-crsDvSIY6qs4g-XE-93qjVeIqo69WzIwwl-I",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"orderType\": \"sell\",\r\n  \"productId\": \"af7aabc3-15e5-4f23-ac89-1a54bde4b071\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/orders",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "checkOrder",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4MTJiY2NlZDVkZGIzYjkyYmY5MTYxMSIsImlhdCI6MTc0NzUwMTg1MCwiZXhwIjoxNzQ3NTA1NDUwfQ.zi5e4BkW7LTTr6MQU4-6kvDwe9hm9gnnp5aHxYPGj7k",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/orders/product/8b8dc3f6-13ab-488f-a429-404a5dfd833b",
+							"protocol": "https",
+							"host": [
+								"apiforshopsinventorymanagementsystem",
+								"onrender",
+								"com"
+							],
+							"path": [
+								"orders",
+								"product",
+								"8b8dc3f6-13ab-488f-a429-404a5dfd833b"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "createToken",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "user01",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "secpassword*",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"username\": \"user01\",\r\n  \"password\": \"secpassword*\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apiforshopsinventorymanagementsystem.onrender.com/auth/login",
+					"protocol": "https",
+					"host": [
+						"apiforshopsinventorymanagementsystem",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "checkServerStatus",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
